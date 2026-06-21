@@ -1,0 +1,17 @@
+# Ambiente virtual
+venv/
+.venv/
+env/
+
+# Cache do Python
+__pycache__/
+*.pyc
+
+# Segredos / variáveis de ambiente
+.env
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Sistema
+.DS_Store
